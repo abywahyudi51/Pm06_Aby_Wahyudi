@@ -1,0 +1,136 @@
+Aby Wahyudi · 240104040190 · TI24B · 16 Desember 2026
+WargaHub P06 debug 1.0 (1) · id.antasari.p06.wargahub
+Sumber 459dcfa689e17cd233c37bb11858b5bc9dbe7b5c
+SHA-256 APK 52b9497901069f65652720266cfd14f7e75ac984c1c84455cfbd6aed6be2893f
+
+Eksperimen batas minimum judul 4 karakter
+PolicyAndValidationTest > validationBoundaries FAILED
+    java.lang.AssertionError at PolicyAndValidationTest.kt:34
+1 test completed, 1 failed
+
+Pengujian setelah pemulihan ke 5 karakter
+BUILD SUCCESSFUL in 4m 2s
+87 actionable tasks: 16 executed, 71 up-to-date
+0 errors, 3 warnings
+id.antasari.p06.wargahub.ComposeHostTest | 4 lulus
+   emptyFormShowsValidation
+   createEditDeleteThroughUi
+   fourTabsAndLogout
+   badLoginStaysOutsideProtectedPages
+id.antasari.p06.wargahub.PolicyAndValidationTest | 5 lulus
+   validationBoundaries
+   passwordVerifierRejectsWrongPassword
+   ownershipAndRole
+   onlyStaffMayAdvance
+   editingNeedsOwnerAndNewStatus
+id.antasari.p06.wargahub.RepositoryTest | 6 lulus
+   citizenCannotAdvanceAndStaffCannotRewriteContent
+   crudAndReopen
+   processedReportCannotBeEditedByOwner
+   anotherCitizenCannotReadEditOrDelete
+   invalidInputNeverWrites
+   logoutClosesRepositoryAndMissingIdIsSafe
+
+Kegagalan dependensi instrumentasi sebelum memakai Espresso 3.7.0
+java.lang.RuntimeException: java.util.concurrent.ExecutionException: java.lang.RuntimeException: java.lang.NoSuchMethodException: android.hardware.input.InputManager.getInstance []
+
+awal
+id.antasari.p06.wargahub.BuktiAby:.
+
+Time: 131.143
+
+OK (1 test)
+
+ubah
+id.antasari.p06.wargahub.BuktiAby:.
+
+Time: 53.401
+
+OK (1 test)
+
+peran
+id.antasari.p06.wargahub.BuktiAby:.
+
+Time: 93.1
+
+OK (1 test)
+
+nav30
+id.antasari.p06.wargahub.NavigationUiTest:....
+
+Time: 62.941
+
+OK (4 tests)
+
+nav37
+id.antasari.p06.wargahub.NavigationUiTest:....
+
+Time: 97.387
+
+OK (4 tests)
+
+JDB · ReportRepository.save
+Breakpoint hit: "thread=main", id.antasari.p06.wargahub.data.ReportRepository$save$2.invokeSuspend(), line=30 bci=74
+main[1]  u.role = "WARGA"
+main[1]  this.$id = 0
+main[1]  u.id = "warga-a"
+main[1] >
+Step completed: "thread=main", id.antasari.p06.wargahub.data.ReportRepository$save$2.invokeSuspend(), line=31 bci=82
+main[1] >
+[(1, 'warga-a', 'P06-A-001 diperbarui', 'SELESAI', 1797419131498), (3, 'warga-b', 'P06-B-001', 'BARU', 1797419263797), (4, 'warga-a', 'P06-A-003', 'BARU', 1797419709066)]
+
+Persistensi
+    <boolean name="dark" value="true" />
+    <boolean name="newest" value="false" />
+    <boolean name="notifications" value="false" />
+before 8873
+stopped STOP
+[(1, 'warga-a', 'P06-A-001 diperbarui', 'SELESAI', 1797419131498), (3, 'warga-b', 'P06-B-001', 'BARU', 1797419263797)]
+
+Urutan dan tema | kondisi saat M17–M18
+    <boolean name="dark" value="true" />
+    <boolean name="newest" value="false" />
+    <boolean name="notifications" value="false" />
+
+Uji notifikasi Android 11
+ | • | now | WargaHub | Operasi lokal selesai. Buka aplikasi untuk memeriksa. |
+
+Uji luring dan ketukan berulang
+pesawat 1
+[(1, 'warga-a', 'P06-A-001 diperbarui', 'SELESAI', 1797419131498), (3, 'warga-b', 'P06-B-001', 'BARU', 1797419263797), (4, 'warga-a', 'P06-A-003', 'BARU', 1797419709066), (5, 'warga-a', 'P06-OFF-01', 'BARU', 1797419936364)]
+[(1, 'warga-a', 'P06-A-001 diperbarui', 'SELESAI', 1797419131498), (3, 'warga-b', 'P06-B-001', 'BARU', 1797419263797), (4, 'warga-a', 'P06-A-003', 'BARU', 1797419709066)]
+[(1, 'warga-a', 'P06-A-001 diperbarui', 'SELESAI', 1797419131498), (3, 'warga-b', 'P06-B-001', 'BARU', 1797419263797), (4, 'warga-a', 'P06-A-003', 'DIPROSES', 1797419709066)]
+
+Pemeriksaan izin, log, pilihan, APK dan data uji khusus perangkat P06_Aby37
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="dark" value="true" />
+    <boolean name="newest" value="false" />
+    <boolean name="notifications" value="true" />
+</map>
+--------- beginning of main
+12-16 11:01:18.435  6818  6818 D WargaHubP06: AUTH_REJECTED
+12-16 11:04:35.900  8348  8348 D WargaHubP06: AUTH_REJECTED
+12-16 11:05:32.659  8348  8348 D WargaHubP06: SAVE_OK
+12-16 11:05:58.572  8348  8348 D WargaHubP06: SAVE_OK
+12-16 11:06:48.090  8549  8549 D WargaHubP06: SAVE_OK
+12-16 11:07:06.191  8549  8549 D WargaHubP06: ACTION_OK
+12-16 11:07:45.017  8662  8662 D WargaHubP06: SAVE_OK
+12-16 11:08:16.061  8662  8662 D WargaHubP06: ACTION_OK
+12-16 11:08:17.428  8662  8662 D WargaHubP06: ACTION_OK
+12-16 11:15:09.868  9355  9355 D WargaHubP06: SAVE_OK
+12-16 11:18:56.563 10407 10407 D WargaHubP06: SAVE_OK
+12-16 11:19:24.531 10407 10407 D WargaHubP06: SAVE_OK
+12-16 11:19:39.192 10407 10407 D WargaHubP06: ACTION_OK
+12-16 11:20:32.926 10407 10407 D WargaHubP06: ACTION_OK
+process=id.antasari.p06.wargahub reason=8 (PERMISSION CHANGE) subreason=0 (UNKNOWN) status=0
+          process=id.antasari.p06.wargahub reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          process=id.antasari.p06.wargahub reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          process=id.antasari.p06.wargahub reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+          process=id.antasari.p06.wargahub reason=10 (USER REQUESTED) subreason=21 (FORCE STOP) status=0
+52b9497901069f65652720266cfd14f7e75ac984c1c84455cfbd6aed6be2893f  base.apk
+android.permission.POST_NOTIFICATIONS
+        android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+[(1, 'warga-a', 'P06-A-001 diperbarui', 'SELESAI', 1797419131498), (3, 'warga-b', 'P06-B-001', 'BARU', 1797419263797), (4, 'warga-a', 'P06-A-003', 'DIPROSES', 1797419709066)]
+TalkBack · fokus visual pada API 37
+     Enabled services:{{com.google.android.marvin.talkback/com.google.android.marvin.talkback.TalkBackService}}
