@@ -65,7 +65,9 @@ Aplikasi meminta POST_NOTIFICATIONS secara kontekstual setelah pilihan di Akun d
 
 ## Status pengujian
 
-**Kandidat MVP lokal.** Pada 16 Desember 2026, 28 skenario internal lulus sesuai batas pengamatan di matriks. Sebanyak 15 tes JVM lulus. Keempat tes instrumentasi berhasil di masing-masing emulator Android 11 API 30 dan Android 17 API 37. Lint mencatat 0 kesalahan dan 3 peringatan. Terdapat 70 tangkapan layar. TalkBack diperiksa melalui fokus visual, tanpa evaluasi audio. Pengujian perangkat fisik dan sesi teman bersama Muhammad Zaini Arsyad belum dilakukan.
+**Kandidat MVP lokal.** Pada 16 Desember 2026, 28 skenario internal lulus sesuai batas pengamatan di matriks. Sebanyak 15 tes JVM lulus. Keempat tes instrumentasi berhasil di masing-masing emulator Android 11 API 30 dan Android 17 API 37. Lint mencatat 0 kesalahan dan 3 peringatan. Tersedia 74 tangkapan layar, terdiri dari 70 bukti internal dan empat bukti uji teman. TalkBack diperiksa melalui fokus visual, tanpa evaluasi audio. Pengujian belum mencakup ponsel fisik.
+
+**[Uji teman bersama Muhammad Zaini Arsyad](docs/uji-teman.md).** Zaini membuat UJI-ZAINI01 (Lampu, Taman Melati RT 05), mencari ZAINI dan membuka kembali [ID 7 berstatus BARU](screenshots/UT04_rincian.png). Setelah dukungan keyboard fisik emulator diaktifkan, pengetikan dan Backspace kembali berfungsi. Zaini memberi nilai **5/5 untuk kemudahan** dan **5/5 untuk aplikasi**. Ia menyukai kombinasi warna dan tidak meminta perubahan tampilan.
 
 ## Acuan
 

@@ -7,7 +7,7 @@ SHA-256 `52b9497901069f65652720266cfd14f7e75ac984c1c84455cfbd6aed6be2893f`
 
 ## Keputusan
 
-**Kandidat MVP lokal.** Seluruh 28 skenario M01–M28 lulus pada lingkungan dan batas pengamatan di bawah. Pengujian melibatkan emulator, tanpa ponsel fisik. [Uji teman oleh Zaini](uji-teman.md) belum berlangsung. Keberhasilan penggunaan tanpa arahan oleh penguji lain belum dapat disimpulkan. Perbaikan alur reset dan pembungkusan kategori berasal dari pemeriksaan internal.
+**Kandidat MVP lokal.** Seluruh 28 skenario M01–M28 lulus pada lingkungan dan batas pengamatan di bawah. Pengujian melibatkan emulator, tanpa ponsel fisik. Dalam [uji teman](uji-teman.md), Muhammad Zaini Arsyad berhasil membuat, mencari dan membuka UJI-ZAINI01, ID 7 berstatus BARU. Bantuan yang diberikan meliputi pengaturan keyboard fisik emulator dan penyiapan ulang formulir. Zaini memberi nilai 5/5 untuk kemudahan dan 5/5 untuk aplikasi. Tidak ada permintaan revisi antarmuka. Perbaikan alur reset dan pembungkusan kategori berasal dari pemeriksaan internal.
 
 ## Lingkungan dan metode
 
@@ -23,7 +23,7 @@ Pixel 7 virtual P06_Aby37 menjalankan Android 17 API 37. Pixel 4 virtual P06_Aby
 | BuktiAby | Tiga tahap awal, ubah dan peran lulus pada API 37. |
 | Lint | 0 kesalahan, 3 peringatan. [Penjelasan dan eksperimen](debugging.md). |
 
-[Jejak teknis](bukti-uji.txt) memuat hasil terpisah dari setiap suite. M01–M15 menggunakan otomasi Compose melalui layar aplikasi. M16–M28 memakai ADB, UI Automator, pengaturan Android, debugger JDB, TalkBack, tes Repository dan pemeriksaan data di emulator. Pengujian internal ini tidak dihitung sebagai sesi Zaini. Tersedia 70 tangkapan layar.
+[Jejak teknis](bukti-uji.txt) memuat hasil terpisah dari setiap suite. M01–M15 menggunakan otomasi Compose melalui layar aplikasi. M16–M28 memakai ADB, UI Automator, pengaturan Android, debugger JDB, TalkBack, tes Repository dan pemeriksaan data di emulator. Sebanyak 70 tangkapan layar berasal dari pengujian internal dan empat dari sesi Zaini. Jumlah seluruhnya 74.
 
 ## Matriks bukti
 

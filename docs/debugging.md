@@ -30,3 +30,7 @@ Lint melaporkan 0 kesalahan dan 3 peringatan. Target SDK 36 dan core-ktx 1.17.0 
 ## Menelusuri penyimpanan ID 4
 
 JDB pada Windows awalnya mencoba koneksi shared memory. Setelah memakai koneksi socket melalui port ADB khusus proses debug, breakpoint di ReportRepository.save baris 30 tercapai. Data yang diamati adalah id = 0, u.id = warga-a dan u.role = WARGA. Perintah next mencapai baris 31 untuk dao.insert. ID 0 menandai alur tambah. Setelah proses dilanjutkan, [daftar laporan](../screenshots/M19_laporan.png) menampilkan P06-A-003 sebagai ID 4 meski izin notifikasi ditolak. Saat eksekusi dijeda oleh debugger, Android sempat menampilkan peringatan aplikasi tidak merespons. Setelah dilanjutkan, daftar kembali dapat diakses.
+
+## Keyboard fisik pada sesi Zaini
+
+Fokus sudah berada di kolom Judul, tetapi emulator mengabaikan masukan keyboard fisik. Nilai hw.keyboard pada konfigurasi AVD serta hardware-qemu.ini menunjukkan dukungan keyboard nonaktif. Setelah mengatur hw.keyboard=yes dan hw.keyboard.lid=no, emulator dimulai ulang dengan formulir kosong. Pengujian masukan dari jendela Windows menghasilkan dua huruf pada kolom email kosong, lalu Backspace menghapusnya. Zaini kemudian melanjutkan [uji teman](uji-teman.md) dan berhasil menyimpan ID 7. Perubahan hanya pada AVD P06_Aby37. APK tetap sama.
